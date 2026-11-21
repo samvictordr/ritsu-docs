@@ -161,4 +161,4 @@ and the app will surface a notice.
 ## Contact
 
 Questions, data requests, or reports of abuse:
-**stone.excalibre.99@gmail.com**
+**samvictordr@outlook.com*
