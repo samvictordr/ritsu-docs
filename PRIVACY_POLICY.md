@@ -1,12 +1,12 @@
-# Ritsu — Privacy Policy
+# ritsu! Privacy Policy
 
-**Last updated: 21 November 2026**
+**Last updated: 27 November 2026**
 
-Ritsu is a companion app for osu! players. It shows your osu! statistics,
+ritsu! is a companion app for osu! players. It shows your osu! statistics,
 tracks their history over time, and lets you add friends and compare
 progress with them.
 
-Ritsu is not affiliated with, endorsed by, or sponsored by ppy Pty Ltd, the
+ritsu! is not affiliated with, endorsed by, or sponsored by ppy Pty Ltd, the
 developer of osu!. "osu!" is a trademark of its respective owner.
 
 ---
@@ -15,7 +15,7 @@ developer of osu!. "osu!" is a trademark of its respective owner.
 
 ### From your osu! account
 
-When you sign in with osu!, Ritsu receives the following through the official
+When you sign in with osu!, ritsu! receives the following through the official
 osu! API, with your consent, under the `public` and `identify` scopes:
 
 - Your osu! user ID, username, and avatar URL
@@ -24,8 +24,8 @@ osu! API, with your consent, under the `public` and `identify` scopes:
   time, level, ranked and total score, hit counts, and grade counts
 - Your top plays, recent plays, and most-played beatmaps
 
-Ritsu never receives your osu! password. Authentication happens on osu!'s own
-website, and Ritsu only ever holds a revocable access token.
+ritsu! never receives your osu! password. Authentication happens on osu!'s own
+website, and ritsu! only ever holds a revocable access token.
 
 ### Created by the app
 
@@ -38,29 +38,39 @@ website, and Ritsu only ever holds a revocable access token.
 
 ### Crash reports
 
-If the app crashes or hits an unexpected error, Ritsu sends a crash report to
+If the app crashes or hits an unexpected error, ritsu! sends a crash report to
 Sentry so we can fix it. A report contains the error, a stack trace, your
 device model, operating system version, and the app version. Crash reports
 are configured to exclude your IP address, your osu! identity, and the
 contents of network requests. Crash reports are stored by Sentry in the
-European Union (Germany). Ritsu does not use Sentry for performance tracing,
+European Union (Germany). ritsu! does not use Sentry for performance tracing,
 screen recording, or analytics.
+
+### Feedback you send
+
+If you use **Send feedback** in Settings, ritsu! sends your message to Sentry,
+along with your device model, operating system version, and the app version.
+The form also has optional name and email fields; anything you type there is
+sent with the message so we can reply, and nothing is filled in for you.
+Feedback is stored by Sentry in the European Union (Germany), like crash
+reports.
 
 ### What we do not collect
 
-Ritsu does **not** collect, and has no ability to access:
+ritsu! does **not** collect, and has no ability to access:
 
-- Your name, email address, phone number, or postal address
+- Your name, email address, phone number, or postal address (unless you
+  choose to type a name or email into the feedback form)
 - Your location
 - Your contacts, photos, camera, microphone, or health data
-- Advertising identifiers — Ritsu contains no advertising and no analytics
+- Advertising identifiers, ritsu! contains no advertising and no analytics
   or tracking SDKs
-- Anything from your Spotify account — Ritsu never asks you to sign in to
+- Anything from your Spotify account, ritsu! never asks you to sign in to
   Spotify. It uses Spotify's public catalogue search under its own app
   credentials, so it has no access to your playlists, listening history, or
   account
 
-Ritsu does not track you across other apps or websites.
+ritsu! does not track you across other apps or websites.
 
 ---
 
@@ -85,7 +95,7 @@ the basic account record created when you first sign in.
 ## Who we share it with
 
 We do not sell your data. We do not share it with advertisers or data
-brokers. There are no analytics or advertising SDKs in Ritsu.
+brokers. There are no analytics or advertising SDKs in ritsu!.
 
 Data is shared only with the services that make the app work:
 
@@ -98,7 +108,7 @@ Data is shared only with the services that make the app work:
 | iTunes Search API (Apple) | Beatmap artist and title | To resolve song names |
 | Sentry | Crash reports (see above) | To find and fix crashes |
 
-Other Ritsu users can see your username and avatar. Friends can also see
+Other ritsu! users can see your username and avatar. Friends can also see
 your public osu! statistics, which the app loads from osu! — the same
 information already public on your osu! profile. Your friend code is visible
 only to you.
@@ -123,7 +133,7 @@ stored data. It cannot be undone. Your osu! account is unaffected.
 deleting your account.
 
 **Revoke osu! access.** Signing out removes your tokens from the device. You
-can additionally revoke Ritsu's access at any time from your osu! account
+can additionally revoke ritsu!'s access at any time from your osu! account
 settings at https://osu.ppy.sh/home/account/edit.
 
 **Block and report.** You can block any user from their profile, which
@@ -135,7 +145,7 @@ reviewed and actioned, which may include removing the account.
 
 ## Children
 
-Ritsu is not directed at children under 13, and we do not knowingly collect
+ritsu! is not directed at children under 13, and we do not knowingly collect
 data from them. If you believe a child has provided us data, contact us and
 we will delete it.
 
@@ -146,19 +156,17 @@ we will delete it.
 All network traffic uses HTTPS. Tokens are stored in the platform secure
 enclave (iOS Keychain / Android Keystore). Server-side access is restricted
 by row-level security policies so that users can only read and change the
-rows they are party to. Every server function verifies your signed session
-before acting.
+rows they are party to.
 
 ---
 
 ## Changes
 
 If this policy changes materially, the "last updated" date above will change
-and the app will surface a notice.
 
 ---
 
 ## Contact
 
 Questions, data requests, or reports of abuse:
-**samvictordr@outlook.com*
+*samvictordr@outlook.com*
